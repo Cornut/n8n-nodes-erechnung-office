@@ -14,6 +14,9 @@
 		"name": "vidato LLC",
 		"email": "info@vida.to"
 	},
+	"publishConfig": {
+		"access": "public"
+	},
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/Cornut/n8n-nodes-erechnung-office.git"
